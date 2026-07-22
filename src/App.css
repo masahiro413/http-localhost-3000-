@@ -1,0 +1,74 @@
+.app-shell {
+  min-height: 100vh;
+  display: grid;
+  gap: 2rem;
+  align-content: center;
+  padding: 3rem 1.5rem;
+}
+
+.hero {
+  max-width: 42rem;
+}
+
+.eyebrow {
+  margin: 0 0 1rem;
+  color: #2563eb;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.hero h1 {
+  margin: 0;
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  line-height: 1.1;
+}
+
+.description {
+  margin: 1.5rem 0 0;
+  font-size: 1.125rem;
+  line-height: 1.7;
+  color: #475569;
+}
+
+.details {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+  gap: 1rem;
+}
+
+.detail-card {
+  padding: 1.5rem;
+  border: 1px solid #cbd5e1;
+  border-radius: 1rem;
+  background: rgba(255, 255, 255, 0.85);
+  box-shadow: 0 18px 45px rgba(15, 23, 42, 0.08);
+}
+
+.detail-card h2 {
+  margin: 0 0 0.75rem;
+  font-size: 1.25rem;
+}
+
+.detail-card p {
+  margin: 0;
+  color: #475569;
+  line-height: 1.6;
+}
+
+@media (prefers-color-scheme: dark) {
+  .eyebrow {
+    color: #93c5fd;
+  }
+
+  .description,
+  .detail-card p {
+    color: #cbd5e1;
+  }
+
+  .detail-card {
+    border-color: #334155;
+    background: rgba(15, 23, 42, 0.7);
+    box-shadow: none;
+  }
+}
